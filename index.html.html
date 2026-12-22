@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tanay and Srijian — independent web creators building digital experiences for local businesses.">
+<title>T&S | Web Creators</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--background:#080b12;--surface:#111824;--accent:#64e6c1;--text:#f4f6fa;--muted:#a4afbd;--border:#253142}
+body{background:var(--background);color:var(--text);font-family:Arial,sans-serif;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:100;background:rgba(8,11,18,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:20px 9%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px}.logo span{color:var(--accent)}
+nav{display:flex;gap:27px}nav a{color:var(--muted);font-size:14px;transition:.3s}nav a:hover{color:var(--accent)}
+.hero{min-height:87vh;padding:110px 10%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 85% 20%,#16423c 0%,transparent 35%),radial-gradient(ellipse at 10% 85%,#1c2949 0%,transparent 38%)}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:4px;font-size:12px;margin-bottom:22px}
+.hero h1{font-size:clamp(45px,7vw,85px);max-width:900px;line-height:1.08;letter-spacing:-3px}.hero h1 span{color:var(--accent)}
+.hero p{max-width:580px;color:var(--muted);font-size:17px;margin-top:25px}
+.actions{display:flex;gap:15px;margin-top:35px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:6px;font-weight:bold;font-size:14px;transition:.3s}.btn:hover{transform:translateY(-4px)}
+.primary{background:var(--accent);color:#07120f}.outline{border:1px solid #526071}
+section{padding:90px 10%}.section-tag{color:var(--accent);font-size:12px;letter-spacing:3px;text-transform:uppercase}
+section h2{font-size:clamp(30px,4vw,45px);margin:12px 0 18px}.description{max-width:680px;color:var(--muted)}
+.projects{background:#0d121c}.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;margin-top:40px}
+.project{background:var(--surface);border:1px solid var(--border);padding:32px;border-radius:12px;transition:.3s}
+.project:hover{transform:translateY(-7px);border-color:var(--accent)}
+.project-number{color:var(--accent);font-size:12px;letter-spacing:2px}
+.project h3{font-size:24px;margin:20px 0 12px}.project p{color:var(--muted);font-size:14px;min-height:85px}
+.project a{display:inline-block;color:var(--accent);font-weight:bold;margin-top:22px;font-size:14px}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
+.member{background:var(--surface);border:1px solid var(--border);padding:30px;border-radius:12px}
+.initial{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:#193a36;color:var(--accent);font-weight:bold;margin-bottom:20px}
+.member h3{font-size:23px}.member p{color:var(--muted);font-size:14px;margin-top:5px}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.skill{border:1px solid #354355;padding:10px 17px;border-radius:30px;color:#c2cbd5;font-size:13px}
+.contact{text-align:center;background:#0d121c}.contact p{max-width:550px;color:var(--muted);margin:auto}
+footer{padding:28px 10%;border-top:1px solid var(--border);color:#8994a3;text-align:center;font-size:13px}
+footer span{color:var(--accent)}
+@media(max-width:650px){header{padding:17px 6%;flex-wrap:wrap;gap:15px}nav{gap:15px}nav a{font-size:12px}.hero{padding:85px 7%;min-height:75vh}.hero h1{letter-spacing:-1.5px}section{padding:65px 7%}}
+@media(max-width:390px){nav{gap:10px}}
+</style>
+</head>
+<body>
+<header>
+<a href="#" class="logo">T&S<span>.</span></a>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow">Independent Web Creators</div>
+<h1>Turning ideas into <span>digital experiences.</span></h1>
+<p>We are Tanay and Srijian. We build modern, practical websites that help local businesses establish their presence in the digital world.</p>
+<div class="actions"><a href="#projects" class="btn primary">Explore our work ↗</a><a href="#about" class="btn outline">Discover our story</a></div>
+</section>
+<section id="about">
+<div class="section-tag">01 / About us</div><h2>Ideas deserve to go online.</h2>
+<p class="description">We are an independent student web development team interested in technology, creativity and problem-solving. We work on websites that make it easier for local businesses to share their information with customers. Every project is an opportunity to learn, create and improve.</p>
+</section>
+<section class="projects" id="projects">
+<div class="section-tag">02 / Our work</div><h2>Selected projects.</h2>
+<p class="description">Real projects created to give local businesses a better online presence.</p>
+<div class="project-grid">
+<article class="project"><div class="project-number">PROJECT 01</div><h3>Momo King Corner</h3><p>A responsive informational website for a local food stall, featuring its menu, opening hours, location and contact information.</p><a href="https://webstersys.github.io/momo-king-corner/" target="_blank" rel="noopener noreferrer">Explore project ↗</a></article>
+<article class="project"><div class="project-number">PROJECT 02</div><h3>Ganesh Fruit Juice Centre</h3><p>A digital project for a local juice centre, helping customers access its business information online.</p><a href="https://qrfy.io/N8PyK9I73E" target="_blank" rel="noopener noreferrer">Explore project ↗</a></article>
+</div>
+</section>
+<section id="team">
+<div class="section-tag">03 / The people behind it</div><h2>Meet the team.</h2>
+<p class="description">Two creators, one shared interest in building something meaningful through technology.</p>
+<div class="team-grid">
+<div class="member"><div class="initial">T</div><h3>Tanay</h3><p>Co-owner · Web Creator</p></div>
+<div class="member"><div class="initial">S</div><h3>Srijian</h3><p>Co-owner · Web Creator</p></div>
+</div>
+</section>
+<section id="skills">
+<div class="section-tag">04 / Our toolkit</div><h2>Built with these tools.</h2>
+<div class="skills"><span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">Responsive Design</span><span class="skill">Visual Studio Code</span><span class="skill">GitHub</span><span class="skill">GitHub Pages</span></div>
+</section>
+<section class="contact" id="contact">
+<div class="section-tag">05 / Contact</div><h2>Have a project in mind?</h2>
+<p>Have an idea for a website or want to work with us? We are interested in exploring new projects and creating useful digital experiences.</p>
+</section>
+</main>
+<footer>© 2026 <span>TANAY × SRIJIAN</span> · Built with curiosity and code.</footer>
+</body>
+</html>
